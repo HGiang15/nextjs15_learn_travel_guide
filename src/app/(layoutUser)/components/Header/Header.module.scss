@@ -1,0 +1,44 @@
+.container {
+    background: #fff9e5;
+    color: #4e5358;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    width: 1440px;
+    height: 116px;
+    max-width: calc(100% - 48px);
+    margin: 0 auto;
+    padding: 44px 0;
+
+    .logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+    }
+
+    .nav {
+        display: flex;
+        gap: 42px;
+
+        .navItem {
+            color: #4e5358;
+            text-align: center;
+            font-size: 16px;
+            line-height: 1.75;
+
+            &:hover {
+                text-decoration: underline;
+            }
+        }
+    }
+
+    .actions {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+}

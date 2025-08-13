@@ -1,0 +1,112 @@
+.container {
+    background: #fff9e5;
+    margin-top: auto;
+}
+
+.footer {
+    width: 1440px;
+    height: auto;
+    max-width: calc(100% - 48px);
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 100px 130px 30px;
+    border-bottom: 1px solid #ccc;
+
+    .column {
+        display: flex;
+        flex-direction: column;
+        row-gap: 16px;
+
+        .title {
+            padding-bottom: 24px;
+            color: #191b1d;
+            font-size: 22px;
+            font-weight: 600;
+            line-height: 1.273;
+        }
+
+        .link {
+            color: #4e5358;
+            font-size: 16px;
+            line-height: 1.75;
+        }
+
+        .subscribes {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            column-gap: 10px;
+
+            input {
+                width: 285px;
+                height: 60px;
+                border-radius: 30px;
+                border: 1px solid #b7b7b7;
+                padding: 12px;
+                background: transparent;
+
+                &::placeholder {
+                    color: #4e5358;
+                    font-size: 16px;
+                    line-height: 1.75;
+                }
+
+                &:focus {
+                    color: #4e5358;
+                }
+            }
+
+            button {
+                padding: 15px 35px;
+            }
+        }
+
+        .follow {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            button:hover {
+                background: #ff5b26;
+            }
+        }
+
+        .region {
+            display: flex;
+            flex-direction: column;
+
+            .label {
+                color: #4e5358;
+                font-size: 16px;
+                line-height: 1.75;
+                margin-bottom: 10px;
+            }
+
+            .select {
+                background: transparent;
+                border: none;
+                border-bottom: 1px solid #ccc;
+                padding-bottom: 10px;
+                color: #191b1d;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 1.67;
+                width: 65%;
+            }
+        }
+    }
+}
+
+.bottom {
+    text-align: center;
+    padding: 20px 0;
+
+    p {
+        color: #4e5358;
+        text-align: center;
+        font-size: 16px;
+        line-height: 1.75;
+    }
+}

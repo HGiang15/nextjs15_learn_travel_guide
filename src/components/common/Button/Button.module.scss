@@ -1,0 +1,64 @@
+.button {
+    border-radius: 60px;
+    border: none;
+    padding: 8px 24px;
+    font-size: 16px;
+    line-height: 1.75;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: opacity 0.2s ease;
+    cursor: pointer;
+
+    &:hover {
+        opacity: 0.9;
+    }
+}
+
+.onlyIcon {
+    padding: 8px;
+    border-radius: 50%;
+}
+
+.iconLeft,
+.iconRight {
+    display: inline-flex;
+    align-items: center;
+}
+
+.primary {
+    background: #ff5b26;
+    color: #fff;
+}
+
+.secondary {
+    background: #05aaff;
+    color: #fff;
+}
+
+.warning {
+    background: #ffc200;
+    color: #191b1d;
+}
+
+.danger {
+    background: #ff3b30;
+    color: #fff;
+}
+
+.text {
+    background: transparent;
+    color: #191b1d;
+}
+
+.outline {
+    background: #191b1d;
+    color: #fff;
+}
+
+// Cách dùng
+// <Button iconLeft={<FaUser />}>Login</Button> trái
+// <Button variant="primary" iconRight={<FaArrowRight />}> phải
+//     Sign Up
+// </Button>
+// <Button variant="outline" iconLeft={<FaUser />} onlyIcon /> icon ko

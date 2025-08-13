@@ -1,0 +1,25 @@
+.userList {
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    list-style: none;
+}
+
+.title {
+    font-size: 22px;
+    margin-bottom: 16px;
+}
+
+.userCard {
+    border: 1px solid #ccc;
+    padding: 22px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.userName {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
