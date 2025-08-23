@@ -1,0 +1,51 @@
+.container {
+    background: #fff;
+}
+
+.road {
+    padding: 150px 0 0;
+}
+
+.wrapper {
+    .item {
+        border-bottom: 1px solid #ddd;
+        padding: 15px 0;
+
+        .header {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            gap: 10px;
+
+            .icon {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 24px;
+                height: 24px;
+                border: 1px solid #000;
+                border-radius: 50%;
+                font-size: 16px;
+                font-weight: bold;
+            }
+
+            h4 {
+                margin: 0;
+                font-size: 18px;
+            }
+        }
+
+        .body {
+            margin-top: 10px;
+            color: #555;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+    }
+
+    .active .icon {
+        background: orange;
+        color: white;
+        border-color: orange;
+    }
+}

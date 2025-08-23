@@ -1,0 +1,80 @@
+.container {
+    background: #fff;
+}
+
+.view {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 150px 0;
+    gap: 80px;
+
+    .media {
+        width: 32%;
+        position: relative;
+
+        .location {
+            position: absolute;
+            top: 50%;
+            right: -46px;
+            transform: translateY(-50%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 20px;
+            border-radius: 34px;
+            background: #fff;
+            box-shadow: 0 20px 70px 0 rgba(32, 14, 50, 0.15);
+
+            span {
+                color: #191b1d;
+                font-size: 20px;
+                font-weight: 500;
+            }
+        }
+
+        .experiences {
+            position: absolute;
+            bottom: -12px;
+            right: -40px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-direction: column;
+            padding: 22px;
+            border-radius: 12px;
+            background: #fff;
+            box-shadow: 0 20px 70px 0 rgba(32, 14, 50, 0.15);
+
+            span {
+                color: #191b1d;
+                font-size: 20px;
+                font-weight: 500;
+            }
+
+            .expressions {
+                display: flex;
+                gap: 10px;
+            }
+        }
+    }
+
+    .content {
+        width: 39.5%;
+
+        h2 {
+            color: #191b1d;
+            font-size: 52px;
+            font-weight: 600;
+            line-height: 1.07692;
+            margin-bottom: 18px;
+        }
+
+        p {
+            color: #4e5358;
+            font-size: 18px;
+            line-height: 1.67;
+        }
+    }
+}

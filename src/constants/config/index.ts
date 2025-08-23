@@ -3,10 +3,8 @@ export enum PATH {
     HomePage = "/home",
     Profile = "/profile",
     Products = "/products",
-    Contact = "/contact",
-    Champion = "/champion",
 
-    Destinations = "/destinations", // Điểm đến
+    Destinations = "/destinations",
     About = "/about",
     Blog = "/blog",
     Page = "/page",

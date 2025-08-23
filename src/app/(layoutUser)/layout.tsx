@@ -1,6 +1,6 @@
+import Header from "@/components/layouts/layoutUser/Header";
 import styles from "./layout.module.scss";
-import Header from "./components/Header";
-import Footer from "./components/Footer";
+import Footer from "@/components/layouts/layoutUser/Footer";
 
 export const metadata = {
     title: "My Website",
